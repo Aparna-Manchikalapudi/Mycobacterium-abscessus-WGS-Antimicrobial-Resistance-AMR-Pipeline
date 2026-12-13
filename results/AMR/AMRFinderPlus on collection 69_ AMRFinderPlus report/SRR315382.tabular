@@ -1,0 +1,2 @@
+Protein id	Contig id	Start	Stop	Strand	Element symbol	Element name	Scope	Type	Subtype	Class	Subclass	Method	Target length	Reference sequence length	% Coverage of reference	% Identity to reference	Alignment length	Closest reference accession	Closest reference name	HMM accession	HMM description
+NA	contig00008	81401	82267	+	blaMAB	MAB family class A beta-lactamase	core	AMR	AMR	BETA-LACTAM	CARBAPENEM	EXACTX	289	289	100.00	100.00	289	WP_005091054.1	MAB family class A beta-lactamase	NA	NA

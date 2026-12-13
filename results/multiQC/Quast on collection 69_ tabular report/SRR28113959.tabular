@@ -1,0 +1,23 @@
+Assembly	SRR28113959
+# contigs (>= 0 bp)	49
+# contigs (>= 1000 bp)	28
+# contigs (>= 5000 bp)	20
+# contigs (>= 10000 bp)	20
+# contigs (>= 25000 bp)	18
+# contigs (>= 50000 bp)	15
+Total length (>= 0 bp)	5009381
+Total length (>= 1000 bp)	5002135
+Total length (>= 5000 bp)	4988277
+Total length (>= 10000 bp)	4988277
+Total length (>= 25000 bp)	4952039
+Total length (>= 50000 bp)	4852878
+# contigs	31
+Largest contig	677952
+Total length	5004491
+GC (%)	64.17
+N50	388088
+N90	152200
+auN	396696.4
+L50	6
+L90	12
+# N's per 100 kbp	0.00

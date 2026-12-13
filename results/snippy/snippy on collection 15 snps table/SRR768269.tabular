@@ -1,0 +1,65 @@
+CHROM	POS	TYPE	REF	ALT	EVIDENCE	FTYPE	STRAND	NT_POS	AA_POS	EFFECT	LOCUS_TAG	GENE	PRODUCT
+NC_010397	45898	snp	C	A	A:63 C:0	CDS	+	92/294	31/97	missense_variant c.92C>A p.Pro31Gln	MAB_RS00390		type VII secretion system protein EsxS
+NC_010397	81392	ins	A	AC	AC:259 A:0	CDS	+	887/938	296/311	frameshift_variant c.886dupC p.Arg296fs	MAB_RS00570		DUF1254 domain-containing protein
+NC_010397	115663	snp	G	A	A:165 G:0	CDS	-	359/399	120/132	missense_variant c.359C>T p.Thr120Ile	MAB_RS00730		secretion protein EspR
+NC_010397	118853	del	TG	T	T:106 TG:0	CDS	-	30/156	10/51	frameshift_variant c.30delC p.Met11fs	MAB_RS00745		hypothetical protein
+NC_010397	280242	snp	T	C	C:84 T:0	CDS	+	919/1029	307/342	stop_lost c.919T>C p.Ter307Glnext*?	MAB_RS01555	ligD	non-homologous end-joining DNA ligase
+NC_010397	379459	snp	G	T	T:188 G:0	CDS	+	1501/1515	501/504	missense_variant c.1501G>T p.Gly501Trp	MAB_RS02075	glpK	glycerol kinase GlpK
+NC_010397	404073	snp	G	A	A:107 G:0	CDS	+	569/693	190/230	missense_variant c.569G>A p.Arg190His	MAB_RS02175		Rv0518 family GDSL lipase
+NC_010397	453549	complex	TGCT	CGCC	CGCC:49 TGCT:0	CDS	-	1091/1221	363/406	missense_variant c.1088_1091delAGCAinsGGCG p.GlnHis363ArgArg	MAB_RS02435		MFS transporter
+NC_010397	454962	complex	ACGCGACT	GGGCCACC	GGGCCACC:105 ACGCGACT:0	CDS	-	787/1026	260/341	synonymous_variant c.780_787delAGTCGCGTinsGGTGGCCC p.264	MAB_RS02440		PLP-dependent cysteine synthase family protein
+NC_010397	677219	snp	C	T	T:171 C:0	CDS	+	299/1578	100/525	missense_variant c.299C>T p.Ser100Leu	MAB_RS03565		sensor histidine kinase
+NC_010397	751603	complex	GCC	ACT	ACT:156 GCC:0	CDS	-	212/678	70/225	missense_variant c.210_212delGGCinsAGT p.Ala71Val	MAB_RS03940	phoU	phosphate signaling complex protein PhoU
+NC_010397	900462	snp	A	G	G:199 A:0	CDS	+	116/918	39/305	missense_variant c.116A>G p.Asp39Gly	MAB_RS04755	paaC	1,2-phenylacetyl-CoA epoxidase subunit PaaC
+NC_010397	910192	snp	T	C	C:161 T:1								
+NC_010397	977296	mnp	CT	AG	AG:262 CT:0	CDS	-	1119/2013	373/670	missense_variant c.1118_1119delAGinsCT p.Gln373Pro	MAB_RS05060		MDR family MFS transporter
+NC_010397	1018593	snp	C	G	G:204 C:0	CDS	-	265/858	89/285	missense_variant c.265G>C p.Ala89Pro	MAB_RS05255		MlaE family ABC transporter permease
+NC_010397	1150461	snp	T	A	A:204 T:0	CDS	-	2849/3042	950/1013	missense_variant c.2849A>T p.Glu950Val	MAB_RS05915		MMPL family transporter
+NC_010397	1277450	complex	CGCCGGCTCA	TGCCAGCACC	TGCCAGCACC:28 CGCCGGCTCA:0	CDS	+	615/1026	205/341	missense_variant c.615_624delCGCCGGCTCAinsTGCCAGCACC p.GlySer207SerThr	MAB_RS06600		PLP-dependent cysteine synthase family protein
+NC_010397	1277987	snp	C	T	T:53 C:0	CDS	+	118/1263	40/420	synonymous_variant c.118C>T p.Leu40Leu	MAB_RS06605		MFS transporter
+NC_010397	1315730	snp	G	A	A:138 G:0								
+NC_010397	1355602	snp	C	A	A:213 C:0	CDS	-	11/675	4/224	missense_variant c.11G>T p.Gly4Val	MAB_RS07000		methyltransferase family protein
+NC_010397	1456616	snp	C	T	T:228 C:0	CDS	+	160/927	54/308	missense_variant c.160C>T p.Leu54Phe	MAB_RS07480		F0F1 ATP synthase subunit gamma
+NC_010397	1466031	ins	C	CA	CA:48 C:0	rRNA	+			non_coding_transcript_variant  	MAB_RS07515		23S ribosomal RNA
+NC_010397	1467380	del	GTGT	G	G:66 GTGT:0								
+NC_010397	1879765	ins	G	GC	GC:225 G:0	CDS	-	359/630	120/209	frameshift_variant c.359dupG p.Ser120fs	MAB_RS09625		TetR/AcrR family transcriptional regulator
+NC_010397	1961281	snp	C	T	T:167 C:0								
+NC_010397	2106418	snp	G	A	A:131 G:0	CDS	-	1070/1092	357/363	missense_variant c.1070C>T p.Thr357Ile	MAB_RS10755		YncE family protein
+NC_010397	2272564	snp	T	A	A:30 T:0	CDS	+	611/1362	204/453	missense_variant c.611T>A p.Leu204Gln	MAB_RS11450		salicylate synthase
+NC_010397	2343302	snp	A	G	G:115 A:0	CDS	-	920/1209	307/402	missense_variant c.920T>C p.Val307Ala	MAB_RS11705		PrsW family intramembrane metalloprotease
+NC_010397	2494702	snp	C	T	T:203 C:0	CDS	+	465/3774	155/1257	synonymous_variant c.465C>T p.Val155Val	MAB_RS12430		bifunctional nitrate reductase/sulfite reductase flavoprotein subunit alpha
+NC_010397	2583761	snp	G	A	A:209 G:0	CDS	-	1513/1800	505/599	missense_variant c.1513C>T p.His505Tyr	MAB_RS12915		thiamine pyrophosphate-requiring protein
+NC_010397	2635537	del	CG	C	C:187 CG:0	CDS	-	308/856	103/284	frameshift_variant c.308delC p.Pro103fs	MAB_RS13175		phytanoyl-CoA dioxygenase family protein
+NC_010397	2939613	del	CGCG	C	C:175 CGCG:0	CDS	+	180/558	60/185	disruptive_inframe_deletion c.180_182delGGC p.Ala61del	MAB_RS14630		TetR/AcrR family transcriptional regulator
+NC_010397	2962321	snp	T	A	A:180 T:0								
+NC_010397	3050530	snp	C	G	G:147 C:0	CDS	-	1519/1926	507/641	missense_variant c.1519G>C p.Val507Leu	MAB_RS15170	dxs	1-deoxy-D-xylulose-5-phosphate synthase
+NC_010397	3072364	snp	C	T	T:224 C:0	CDS	+	1145/1377	382/458	missense_variant c.1145C>T p.Ala382Val	MAB_RS15290		FAD-containing oxidoreductase
+NC_010397	3098618	snp	C	T	T:232 C:0								
+NC_010397	3134089	snp	C	A	A:185 C:0	CDS	-	274/690	92/229	missense_variant c.274G>T p.Gly92Cys	MAB_RS15660		DsbA family protein
+NC_010397	3149796	snp	G	A	A:171 G:0	CDS	-	69/1347	23/448	synonymous_variant c.69C>T p.Arg23Arg	MAB_RS15740		M16 family metallopeptidase
+NC_010397	3364603	snp	T	C	C:165 T:0	CDS	+	789/966	263/321	synonymous_variant c.789T>C p.Ala263Ala	MAB_RS16825		ArsR/SmtB family transcription factor
+NC_010397	3585161	snp	A	G	G:137 A:0								
+NC_010397	3599641	mnp	GGC	CCT	CCT:121 GGC:0	CDS	+	86/945	29/314	missense_variant c.86_88delGGCinsCCT p.ArgPro29ProSer	MAB_RS18035		ketopantoate reductase family protein
+NC_010397	3610807	snp	T	C	C:142 T:0	CDS	-	893/981	298/326	missense_variant c.893A>G p.Asp298Gly	MAB_RS18090		cyclase family protein
+NC_010397	3708845	del	GC	G	G:145 GC:0								
+NC_010397	3793832	snp	G	A	A:296 G:0	CDS	-	743/1431	248/476	missense_variant c.743C>T p.Thr248Ile	MAB_RS18955		glutamate decarboxylase
+NC_010397	3832606	snp	A	C	C:214 A:0	CDS	+	245/1545	82/514	missense_variant c.245A>C p.Tyr82Ser	MAB_RS19145		flotillin family protein
+NC_010397	3844374	snp	A	T	T:166 A:0	CDS	-	213/1140	71/379	synonymous_variant c.213T>A p.Gly71Gly	MAB_RS19200		AI-2E family transporter
+NC_010397	3907495	snp	T	C	C:176 T:0	CDS	+	568/702	190/233	missense_variant c.568T>C p.Trp190Arg	MAB_RS19560		hypothetical protein
+NC_010397	4070722	ins	A	AC	AC:149 A:0	CDS	-	133/854	45/283	frameshift_variant c.133dupG p.Val45fs	MAB_RS20415		metal-dependent hydrolase
+NC_010397	4072133	snp	G	C	C:183 G:0	CDS	+	106/660	36/219	missense_variant c.106G>C p.Ala36Pro	MAB_RS20425		TetR/AcrR family transcriptional regulator
+NC_010397	4072911	snp	T	C	C:181 T:0								
+NC_010397	4083623	snp	A	G	G:168 A:0	CDS	-	1496/1566	499/521	missense_variant c.1496T>C p.Met499Thr	MAB_RS20485		flavin-containing monooxygenase
+NC_010397	4237825	del	GC	G	G:197 GC:0								
+NC_010397	4267957	snp	T	C	C:58 T:0	CDS	-	727/1518	243/505	missense_variant c.727A>G p.Thr243Ala	MAB_RS21300		PucR family transcriptional regulator
+NC_010397	4429624	snp	A	T	T:236 A:0	CDS	-	329/1494	110/497	missense_variant c.329T>A p.Val110Asp	MAB_RS22030		CoA-acylating methylmalonate-semialdehyde dehydrogenase
+NC_010397	4485518	ins	C	CA	CA:162 C:0	CDS	+	158/740	53/245	frameshift_variant c.157dupA p.Ser53fs	MAB_RS22315		cutinase family protein
+NC_010397	4508178	snp	T	C	C:162 T:0								
+NC_010397	4534905	snp	A	C	C:168 A:0	CDS	-	595/1128	199/375	missense_variant c.595T>G p.Ser199Ala	MAB_RS22575		glycoside hydrolase family 3 N-terminal domain-containing protein
+NC_010397	4807615	del	TA	T	T:202 TA:0	CDS	-	288/957	96/318	frameshift_variant c.288delT p.Asp96fs	MAB_RS23780		sulfotransferase family protein
+NC_010397	4824261	ins	G	GC	GC:181 G:0	CDS	-	3406/3537	1136/1178	frameshift_variant c.3406dupG p.Ala1136fs	MAB_RS23855	car	carboxylic acid reductase
+NC_010397	4839962	snp	G	A	A:206 G:0	CDS	+	482/666	161/221	missense_variant c.482G>A p.Arg161Lys	MAB_RS23920		DUF3159 domain-containing protein
+NC_010397	4868802	snp	A	G	G:176 A:0								
+NC_010397	4948086	del	CG	C	C:64 CG:0	CDS	-	1003/1533	335/510	frameshift_variant c.1003delC p.Arg335fs	MAB_RS24480		ArnT family glycosyltransferase
+NC_010397	5022231	snp	A	C	C:296 A:0	CDS	-	516/681	172/226	missense_variant c.516T>G p.Asp172Glu	MAB_RS24870		sensor domain-containing protein
+NC_010397	5025749	snp	C	T	T:187 C:0	CDS	-	16/960	6/319	missense_variant c.16G>A p.Asp6Asn	MAB_RS24885		alpha-ketoacid dehydrogenase subunit beta
