@@ -27,14 +27,14 @@ A reproducible, clinical-grade whole-genome sequencing (WGS) bioinformatics work
 
 ### 1. Read Quality, Assembly Continuity & MLST Summary
 
-| SRA Accession | Total Length (Mb) | N50 (kb) | Q30 (%) | GC (%) | MLST Scheme & ST | QC Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **SRR768269** | 5.14 | 108.5 | 82.1% | 63.90% | `mycobacteria_2` (ST 5) | **PASS** (Control) |
-| **SRR315382** | 5.13 | 173.9 | 83.1% | 64.06% | `mabscessus` (ST 5) | **PASS** (Control) |
-| **SRR28113959** | 5.00 | 388.1 | 94.7% | 64.33% | `mycobacteria_2` (ST 63) | **PASS** |
-| **SRR40576250** | 4.79 | 367.2 | 93.4% | 64.35% | `mabscessus` (Novel ST) | **PASS** |
-| **SRR33530883** | 5.12 | 1,533.6 | 96.2% | 64.17% | `mycobacteria_2` (ST 3) | **PASS** |
-| **SRR36562271** | 0.09 | 1.45 | 94.5% | 59.90% | Untyped (`-`) | **FAIL** (Excluded) |
+| SRA Accession | Read Length (bp) | Adapter (%) | Total Length (Mb) | N50 (kb) | Q30 (%) | GC (%) | MLST Scheme & ST | QC Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **SRR768269** | 2×251 | 77.8% | 5.14 | 108.5 | 82.1% | 63.90% | `mycobacteria_2` (ST 5) | **PASS** (Control) |
+| **SRR315382** | 2×100 | 0.8% | 5.13 | 173.9 | 83.1% | 64.06% | `mabscessus` (ST 5) | **PASS** (Control) |
+| **SRR28113959** | 2×150 | 14.1% | 5.00 | 388.1 | 94.7% | 64.33% | `mycobacteria_2` (ST 63) | **PASS** |
+| **SRR40576250** | 2×150 | 52.1% | 4.79 | 367.2 | 93.4% | 64.35% | `mabscessus` (Novel ST) | **PASS** |
+| **SRR33530883** | 2×147 | 0.1% | 5.12 | 1,533.6 | 96.2% | 64.17% | `mycobacteria_2` (ST 3) | **PASS** |
+| **SRR36562271** | 2×151 | 38.4% | 0.09 | 1.45 | 94.5% | 59.90% | Untyped (`-`) | **FAIL** (Excluded) |
 
 ### 2. Antimicrobial Resistance (AMR) & Clinical Interpretation
 
@@ -52,6 +52,7 @@ A reproducible, clinical-grade whole-genome sequencing (WGS) bioinformatics work
 ---
 
 ## Key Clinical & Bioinformatic Takeaways
+* **Read Length, Adapter Read-Through & Contig Continuity:** Comparing the two *M. abscessus* ATCC 19977 reference controls demonstrates that nominal read length alone does not guarantee assembly continuity across repetitive mycobacterial regions. Although `SRR768269` used longer 2×251 bp reads than `SRR315382` (~2×100 bp), severe adapter read-through (77.8%, leaving 53.9% surviving bases after `fastp` trimming) reduced its effective read length and N50 (108.5 kb vs. 173.9 kb). In contrast, well-sized 2×150 bp libraries with low adapter content (`SRR33530883`, 0.1% adapter) achieved superior continuity (1.53 Mb N50).
 * **Catching Non-WGS Data via Assembly QC (`SRR36562271`):** Although `SRR36562271` passed raw read quality (`Q30 = 94.5%`), `QUAST` flagged a 90.7 kb assembly (`59.9%` GC) and `Snippy` revealed 1,000x–8,300x read depth restricted to canonical mycobacterial drug-resistance loci (`gyrA`, `gyrB`, `rpoB`, `inhA`, `katG`, `16S/23S rRNA`). Excluding this targeted capture run prevented false-negative WGS AMR reporting.
 * **Complementary AMR Tooling (`AMRFinderPlus` + `ABRicate` + `Snippy`):** Because `AMRFinderPlus` does not currently include a curated `--organism` point-mutation module for *M. abscessus*, pairing it with `ABRicate` (CARD) for `erm(41)` intactness and `Snippy` for single-copy rRNA operon variant calling provided complete coverage of both gene-level and chromosomal resistance mechanisms.
 * **Filtering Cross-Species Homology False Positives:** `ABRicate` (CARD) flagged `rpoB2` (~80.8% identity to *Nocardia* `AP006618.1`) and `RbpA` (~80.3–82.1% identity) across all passing isolates. Applying a **≥90% nucleotide identity threshold** cleanly excluded off-target housekeeping homology hits while retaining true `blaMAB` and `erm(41)` calls.
